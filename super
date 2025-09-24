@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Growth Blueprint for Gary Smith Fords</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <!-- Chosen Palette: Brilliant Blues & Grays -->
+    <!-- Application Structure Plan: A top-to-bottom, scrolling infographic narrative. The flow guides the client from a high-level vision ('Facebook Dealership Accelerator'), through a diagnosis of the current situation ('Under the Hood'), to the proposed unified solution (a 'Fractional CMO' flowchart). It then breaks down the execution into a clear, phased timeline. This linear, visual-first structure is chosen to make a complex strategy highly digestible and persuasive, classic to the infographic format. -->
+    <!-- Visualization & Content Choices: Report Info: Current marketing is fragmented. -> Goal: Organize & show relationships. -> Viz Method: HTML/CSS Flowchart. -> Interaction: None, static visual. -> Justification: Clearly illustrates how the proposed central role connects disparate lead sources into a single, efficient process. Method: HTML/Tailwind. Report Info: Show service dept. growth. -> Goal: Inform/Compare. -> Viz Method: Donut Chart. -> Interaction: Tooltip on hover. -> Justification: Effectively shows the projected 'lift' as a significant portion of the new, higher total of appointments. Library: Chart.js. Report Info: Show sales conversion increase. -> Goal: Compare. -> Viz Method: Bar Chart. -> Interaction: Tooltip on hover. -> Justification: Provides a simple, powerful before-and-after comparison of a key metric. Library: Chart.js. New Section: Market Size data. -> Goal: Inform/Compare. -> Viz Method: HTML/CSS styled circles. -> Interaction: None, static visual. -> Justification: Visually represents the scale difference between Facebook and other platforms without using SVG, emphasizing the "100x" claim from the source material. Method: HTML/Tailwind. New Section: Generate ad copy. -> Goal: Inform/Generate. -> Viz Method: User input, text output. -> Interaction: Textarea input, button click, dynamic content generation from Gemini API. -> Justification: Demonstrates the value of the new service live on the page, providing a tangible example of fractional CMO output. Library: Gemini API (via fetch). -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F7F4;
+            color: #333333;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .stat-card h3 {
+            color: #005A9C;
+        }
+        .circle {
+            border-radius: 50%;
+            border: 4px solid;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="bg-white">
+        <header class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 text-center border-b">
+            <div class="flex flex-col items-center justify-center">
+                 <h1 class="text-3xl font-bold text-gray-800">Cyber Boat Pros</h1>
+                 <p class="text-sm text-gray-500">Prepared for Gary Smith Fords | September 18, 2025</p>
+            </div>
+        </header>
+
+        <section id="hero" class="text-center py-20 px-4">
+            <h1 class="text-5xl md:text-6xl font-black text-[#005A9C] mb-4">FACEBOOK DEALERSHIP ACCELERATOR</h1>
+            <p class="max-w-3xl mx-auto text-xl text-gray-600">Your All-in-One Plan to Optimize Your Marketing, Reach More Customers, and Increase More Bookings With Facebook</p>
+        </section>
+    </div>
+
+    <section id="crossroads" class="py-16 px-4">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12">Under the Hood: Your Current Process</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-green-500">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Current Engine</h3>
+                    <p class="text-gray-600 mb-4">Our AI-powered SMS campaigns are already bringing old customers back for your new mobile service.</p>
+                    <p class="font-bold text-green-600">✔ Proven Results with Targeted AI</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md border-l-4 border-red-500">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Warning Lights</h3>
+                    <p class="text-gray-600">Marketing efforts are fragmented, advertising results are subpar in service, and a massive audience on social media is being completely ignored.</p>
+                     <p class="font-bold text-red-500">✖ Disjointed Systems & Missed Sales</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="bg-white">
+    <section id="solution" class="py-16 px-4">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="text-4xl font-bold mb-4">The Solution: An Integrated System</h2>
+            <p class="text-lg text-gray-600 mb-12">Your marketing, firing on all cylinders — every channel connected in one high‑performance engine, with Facebook fueling maximum reach and acceleration. Our top dealers use this to turbocharge results.</p>
+            
+            <div class="flex flex-col md:flex-row items-center justify-center gap-8 text-center">
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-gray-100 p-3 rounded-lg">Velocity</div>
+                    <div class="bg-gray-100 p-3 rounded-lg">Apollo</div>
+                    <div class="bg-gray-100 p-3 rounded-lg">Website</div>
+                    <div class="bg-gray-100 p-3 rounded-lg">Google</div>
+                    <div class="bg-gray-100 p-3 rounded-lg">Phone</div>
+                    <div class="bg-gray-100 p-3 rounded-lg">SMS</div>
+                    <div class="bg-gray-100 p-3 rounded-lg"><strong>+ Facebook</strong></div>
+                    <div class="bg-gray-100 p-3 rounded-lg"><strong>+ Instagram</strong></div>
+                </div>
+
+                <div class="hidden md:block text-5xl font-thin text-[#92A8D1]">➔</div>
+                <div class="md:hidden text-5xl font-thin text-[#92A8D1] transform rotate-90">➔</div>
+
+                <div class="bg-[#3D70B2] text-white p-6 rounded-lg shadow-xl">
+                    <h3 class="font-bold text-xl">Unified Hub</h3>
+                    <p>(CyberBoatPros CRM)</p>
+                </div>
+            </div>
+            
+            <div class="mt-8 flex justify-center">
+                 <div class="text-5xl font-thin text-[#92A8D1] transform rotate-90">➔</div>
+            </div>
+
+             <div class="mt-8 grid md:grid-cols-3 gap-8">
+                 <div class="bg-white p-4 border rounded-lg shadow">
+                     <p class="text-2xl mb-2">①</p>
+                     <h4 class="font-bold text-lg">Capture & Nurture</h4>
+                     <p class="text-sm text-gray-600">Engage every lead instantly with AI and automated follow-ups.</p>
+                 </div>
+                 <div class="bg-white p-4 border rounded-lg shadow">
+                     <p class="text-2xl mb-2">②</p>
+                     <h4 class="font-bold text-lg">Book Appointment</h4>
+                     <p class="text-sm text-gray-600">Streamline the booking process for sales and service.</p>
+                 </div>
+                 <div class="bg-white p-4 border rounded-lg shadow">
+                    <p class="text-2xl mb-2">③</p>
+                     <h4 class="font-bold text-lg">Report & Optimize</h4>
+                     <p class="text-sm text-gray-600">Your marketing GPS — showing you what’s working and what’s not.</p>
+                 </div>
+             </div>
+
+        </div>
+    </section>
+    </div>
+    
+    <div class="bg-white">
+        <section id="market-size" class="py-16 px-4">
+            <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4">Why Facebook?</h2>
+                    <p class="text-lg text-gray-600 mb-4">Facebook has more than <strong>100x</strong> the number of monthly active users than any other third-party website in your industry. This represents an enormous, untapped market for your dealership.</p>
+                    <ul class="text-gray-600 space-y-2">
+                        <li><strong>3.06 billion</strong> active users on Facebook a month.</li>
+                        <li>Over <strong>1.2 billion</strong> active users on Facebook Marketplace per month.</li>
+                    </ul>
+                </div>
+                <div class="relative w-full h-80 flex items-center justify-center">
+                    <div class="absolute w-64 h-64 md:w-72 md:h-72 circle border-[#3D70B2] z-10 left-1/2 -translate-x-1/2">
+                         <div>
+                            <span class="text-4xl font-extrabold text-[#005A9C]">3.06 B</span>
+                            <br>
+                            <span class="text-gray-600">Facebook</span>
+                        </div>
+                    </div>
+                    <div class="absolute w-40 h-40 md:w-48 md:h-48 circle border-[#92A8D1] bottom-0 left-0 -translate-x-10">
+                         <div>
+                            <span class="text-xl font-extrabold text-[#005A9C]">29 M</span>
+                            <br>
+                            <span class="text-gray-600">Autotrader</span>
+                        </div>
+                    </div>
+                     <div class="absolute w-40 h-40 md:w-48 md:h-48 circle border-[#92A8D1] bottom-0 right-0 translate-x-10">
+                         <div>
+                            <span class="text-xl font-extrabold text-[#005A9C]">27 M</span>
+                            <br>
+                            <span class="text-gray-600">Cars.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="timeline" class="py-16 px-4">
+        <div class="max-w-3xl mx-auto">
+            <h2 class="text-4xl font-bold text-center mb-12">The 3-Phase Execution Plan</h2>
+            <div class="relative pl-8 border-l-2 border-[#92A8D1]">
+                <div class="mb-12">
+                    <div class="absolute w-6 h-6 bg-[#005A9C] rounded-full -left-3 border-4 border-white"></div>
+                    <h3 class="text-2xl font-bold text-[#005A9C]">Phase 1: Ignition (Months 1-2)</h3>
+                    <p class="text-gray-600 mt-1">We start the engine by launching Facebook & Instagram ads for your service department. This brings in quick wins and steady leads.</p>
+                </div>
+                <div class="mb-12">
+                     <div class="absolute w-6 h-6 bg-[#005A9C] rounded-full -left-3 border-4 border-white"></div>
+                    <h3 class="text-2xl font-bold text-[#005A9C]">Phase 2: Acceleration (Months 3-4)</h3>
+                    <p class="text-gray-600 mt-1">We hit the gas by improving your ads with CyberBoatPros’ CRM AI. Automatic follow-ups help turn more leads into real appointments.</p>
+                </div>
+                <div>
+                     <div class="absolute w-6 h-6 bg-[#005A9C] rounded-full -left-3 border-4 border-white"></div>
+                    <h3 class="text-2xl font-bold text-[#005A9C]">Phase 3: Overdrive (Ongoing)</h3>
+                    <p class="text-gray-600 mt-1">We stay in the fast lane with regular testing, clear tracking, and expert guidance — keeping your dealership growing month after month.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const serviceCtx = document.getElementById('serviceChart').getContext('2d');
+            new Chart(serviceCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Current Appointments', 'Projected Increase'],
+                    datasets: [{
+                        data: [150, 75],
+                        backgroundColor: ['#92A8D1', '#005A9C'],
+                        borderColor: '#FFFFFF',
+                        borderWidth: 4,
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    cutout: '70%',
+                    plugins: {
+                        legend: {
+                            position: 'bottom',
+                             labels: { color: '#333333' }
+                        },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    if (Array.isArray(label)) {
+                                      return label.join(' ');
+                                    } else {
+                                      return label;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            const salesCtx = document.getElementById('salesChart').getContext('2d');
+            new Chart(salesCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['Current Rate', 'Projected Rate'],
+                    datasets: [{
+                        label: 'Conversion Rate',
+                        data: [8, 15],
+                        backgroundColor: ['#92A8D1', '#3D70B2'],
+                        borderColor: '#FFFFFF',
+                        borderWidth: 2,
+                        borderRadius: 4,
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            grid: { display: false },
+                            ticks: {
+                                callback: function(value) { return value + '%' },
+                                color: '#333333'
+                            }
+                        },
+                        x: {
+                           grid: { display: false },
+                           ticks: { color: '#333333' }
+                        }
+                    },
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                title: function(tooltipItems) {
+                                    const item = tooltipItems[0];
+                                    let label = item.chart.data.labels[item.dataIndex];
+                                    if (Array.isArray(label)) {
+                                      return label.join(' ');
+                                    } else {
+                                      return label;
+                                    }
+                                },
+                                label: function(context) {
+                                    return `Conversion: ${context.raw}%`;
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            const apiKey = "";
+            const generateAdBtn = document.getElementById('generate-ad-btn');
+            const adDepartmentInput = document.getElementById('ad-department-input');
+            const adContentDiv = document.getElementById('ad-content');
+            const adPlaceholder = document.getElementById('ad-placeholder');
+            const loadingSpinner = document.getElementById('loading-spinner');
+
+            generateAdBtn.addEventListener('click', async () => {
+                const department = adDepartmentInput.value.trim();
+                if (!department) {
+                    adPlaceholder.textContent = "Please enter a department (e.g., 'Service' or 'Sales').";
+                    return;
+                }
+
+                adPlaceholder.style.display = 'none';
+                adContentDiv.textContent = '';
+                loadingSpinner.style.display = 'flex';
+
+                const prompt = `Generate a compelling and concise Facebook ad for a car dealership's "${department}" department. The ad should include a strong headline, a brief description, and a clear call to action. Focus on a friendly and professional tone.`;
+
+                const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+                let retries = 0;
+                const maxRetries = 5;
+                const baseDelay = 1000;
+
+                const makeApiCall = async () => {
+                    try {
+                        const response = await fetch(apiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }] }),
+                        });
+
+                        if (!response.ok) {
+                             if (response.status === 429 && retries < maxRetries) {
+                                throw new Error('Rate limit exceeded. Retrying...');
+                            }
+                            throw new Error(`API error: ${response.statusText}`);
+                        }
+                        
+                        const result = await response.json();
+                        const generatedText = result?.candidates?.[0]?.content?.parts?.[0]?.text;
+                        if (generatedText) {
+                             adContentDiv.innerHTML = generatedText.replace(/\n/g, '<br>');
+                        } else {
+                            adPlaceholder.textContent = 'Failed to generate ad copy. Please try again.';
+                            adPlaceholder.style.display = 'block';
+                        }
+                    } catch (error) {
+                        if (error.message === 'Rate limit exceeded. Retrying...' && retries < maxRetries) {
+                            retries++;
+                            const delay = baseDelay * Math.pow(2, retries);
+                            setTimeout(makeApiCall, delay);
+                        } else {
+                            adPlaceholder.textContent = `Error: ${error.message}`;
+                            adPlaceholder.style.display = 'block';
+                        }
+                    } finally {
+                        if (retries >= maxRetries || !loadingSpinner.style.display === 'flex') {
+                           loadingSpinner.style.display = 'none';
+                        }
+                    }
+                };
+                
+                makeApiCall();
+            });
+        });
+    </script>
+</body>
+</html>
